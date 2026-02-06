@@ -5,8 +5,9 @@ nvs,        data, nvs,     0x10000,  0xE000,
 nvs_keys, data, nvs_keys,,          0x1000, encrypted
 otadata,    data, ota,     ,         0x2000
 phy_init,   data, phy,     ,         0x1000,
-ota_0,      app,  ota_0,          ,  0x1D0000,
-ota_1,      app,  ota_1,          ,  0x1D0000,
+ota_0,      app,  ota_0,          ,  0x200000,
+ota_1,      app,  ota_1,          ,  0x200000,
 fctry,      data, nvs,            ,  0x6000,
+rcp_fw,     data, spiffs,         ,  3M,
 zb_storage, data, fat,            ,  0x20000
 zb_fct,     data, fat,            ,  1K,
